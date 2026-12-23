@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/sh
 #! -*-perl-*-
 
 # Convert git log output to ChangeLog format.

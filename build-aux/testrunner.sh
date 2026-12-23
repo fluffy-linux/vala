@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/sw/bash/bin/bash
 # testrunner.sh
 #
 # Copyright (C) 2006-2008  Jürg Billeter
